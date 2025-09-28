@@ -46,10 +46,12 @@ public class Library {
 		  for (Book book : books) {
 			  if(book.getTitle().equalsIgnoreCase(Title)) {
 				  System.out.println(" book is found "+book.getTitle()+" "+" author is "+book.getAuthor());
-			  }
-		  }
+			  } else{
+				  
 		  System.out.println("book is not found");
+		  }
 		  
 	  }
 
+}
 }
